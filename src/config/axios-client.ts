@@ -27,11 +27,16 @@ axiosClient.interceptors.response.use(
     };
 
     if (process.env.NODE_ENV === "development") {
-      console.error("[Portfolio API Error]:", {
-        url: error?.config?.url,
-        status,
-        error: customError,
-      });
+      console.error(
+        `[Portfolio API Error] [${status ?? error.code ?? "ERR"}] ${error?.config?.url ?? ""}: ${message}`,
+        {
+          url: error?.config?.url,
+          status,
+          code: error.code,
+          message,
+          data: error?.response?.data,
+        },
+      );
     }
 
     return Promise.reject(customError);
