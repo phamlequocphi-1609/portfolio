@@ -9,7 +9,7 @@ import {
   heroWordVariants,
 } from "@/constants/hero-variants";
 
-const MotionTypography = motion(Typography);
+const MotionTypography = motion.create(Typography);
 
 export const HeroContent = () => {
   return (

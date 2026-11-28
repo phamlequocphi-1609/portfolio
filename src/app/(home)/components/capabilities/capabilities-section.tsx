@@ -28,7 +28,7 @@ const CapabilitiesBarrel = dynamic(
   },
 );
 
-const MotionTypography = motion(Typography);
+const MotionTypography = motion.create(Typography);
 
 export const CapabilitiesSection = () => {
   const { data: apiResponse } = useCapabilities();

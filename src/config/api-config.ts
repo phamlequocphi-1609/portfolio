@@ -3,7 +3,7 @@ export const API_CONFIG = {
     typeof window !== "undefined"
       ? "/api"
       : process.env.NEXT_PUBLIC_API_URL || "/api",
-  TIMEOUT: 10000,
+  TIMEOUT: process.env.NODE_ENV === "development" ? 20000 : 10000,
   HEADERS: {
     "Content-Type": "application/json",
   },

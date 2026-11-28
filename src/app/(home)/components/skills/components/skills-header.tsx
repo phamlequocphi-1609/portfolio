@@ -7,7 +7,7 @@ import {
 } from "@/constants/capabilities-variants";
 import { SKILLS_TITLE_WORDS, SKILLS_SUBTITLE } from "@/constants/skills";
 
-const MotionTypography = motion(Typography);
+const MotionTypography = motion.create(Typography);
 
 export function SkillsHeader() {
   return (
