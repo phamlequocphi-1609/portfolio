@@ -12,4 +12,5 @@ export interface SkillItem {
   name: string;
   category: SkillCategory;
   icon: string;
+  url: string;
 }

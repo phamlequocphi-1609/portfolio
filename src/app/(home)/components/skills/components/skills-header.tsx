@@ -11,7 +11,7 @@ const MotionTypography = motion.create(Typography);
 
 export function SkillsHeader() {
   return (
-    <div className="mb-10 sm:mb-14 text-center px-4">
+    <div className="relative z-10 mb-10 sm:mb-14 text-center px-4">
       <MotionTypography
         tag="h2"
         variant="h2_36_700"
@@ -39,9 +39,13 @@ export function SkillsHeader() {
           </motion.span>
         ))}
       </MotionTypography>
-      <Typography
+      <MotionTypography
         tag="p"
         variant="body_16_400"
+        initial={{ opacity: 0, y: 10 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: false, amount: 0.3 }}
+        transition={{ duration: 0.5, delay: 0.25 }}
         className="text-center max-w-xl mx-auto mt-3 text-muted-foreground"
         text={SKILLS_SUBTITLE}
       />
