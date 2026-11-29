@@ -15,7 +15,7 @@ export const DEFAULT_NAV_ITEMS: NavItem[] = [
   },
   {
     title: "About",
-    href: "#about",
+    href: "/about",
     number: "03",
     description: "Background & Tech Stack",
   },
