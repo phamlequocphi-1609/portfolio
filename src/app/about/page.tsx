@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { ScrollProgress } from "@/components/scroll-progress";
-import { AboutHero } from "./components";
-import { AboutExperience } from "./components/about-experience";
+import { AboutHero, AboutExperience, AboutEducation } from "./components";
 
 export const metadata: Metadata = {
   title: "About | Pham Le Quoc Phi - Software Developer",
@@ -30,6 +29,7 @@ export default function AboutPage() {
       <Navbar />
       <main className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 md:px-12 py-10 sm:py-16">
         <AboutHero />
+        <AboutEducation />
         <AboutExperience />
       </main>
       <Footer />

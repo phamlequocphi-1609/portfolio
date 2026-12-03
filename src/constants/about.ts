@@ -42,12 +42,13 @@ export const WORK_EXPERIENCES: ExperienceItem[] = [
 export const EDUCATION_ITEMS: EducationItem[] = [
   {
     id: "dut",
-    degree: "Bachelor of Engineering in Information Technology",
-    school: "Danang University of Science and Technology (DUT)",
-    period: "2019 - 2023",
+    degree:
+      "Vietnamese-French Training Programme of Excellent Engineers (PFIEV)",
+    school: "Da Nang University of Science and Technology (DUT)",
+    period: "2019 – 2024",
     location: "Da Nang, Vietnam",
     logo: "/dut.jpg",
     description:
-      "Solid foundation in Computer Science, Data Structures & Algorithms, Software Engineering methodologies, and Web Technologies.",
+      "GPA: 7.5/10. Awarded University-level Certificate of Merit for Very Good Academic Performance (2024).",
   },
 ];
